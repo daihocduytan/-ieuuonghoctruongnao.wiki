@@ -1,0 +1,2 @@
+ngành Điều dưỡng học gì và những kỹ năng cần có của một Điều dưỡng viên để đáp ứng yêu cầu nghề nghiệp? Điều dưỡng học trường nào? Tìm hiểu tại đây
+https://duytan.edu.vn/khoa-dieu-duong/nganh-dieu-duong-hoc-gi-ra-truong-lam-gi-j2x
